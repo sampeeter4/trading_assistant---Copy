@@ -1,6 +1,0 @@
-INFO:     Will watch for changes in these directories: ['E:\\Camerin Innovate\\trading_assistant']
-INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
-INFO:     Started reloader process [22152] using StatReload
-INFO:     Started server process [15392]
-INFO:     Waiting for application startup.
-INFO:     Application startup complete.

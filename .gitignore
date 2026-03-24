@@ -1,0 +1,6 @@
+*.log 
+*.err.log 
+*.out.log 
+trading.db 
+venv/ 
+__pycache__/ 
